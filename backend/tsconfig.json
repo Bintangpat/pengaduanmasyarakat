@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "./src",
+    /* Environment Settings */
+    "module": "nodenext",
+    "moduleResolution": "NodeNext",
+    "target": "esnext",
+    "lib": [
+      "esnext"
+    ],
+    "types": [
+      "node"
+    ],
+    /* Extension Support */
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    /* Other Outputs */
+    "sourceMap": true,
+    // Matikan ini karena noEmit aktif
+    "declaration": false,
+    "declarationMap": false,
+    /* Stricter Typechecking Options */
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "strict": true,
+    /* Recommended Options */
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
